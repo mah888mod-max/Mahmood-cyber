@@ -1,24 +1,23 @@
-# Hi, I'm [Mahmood]
+# 🛡️ Cybersecurity, OSINT & AI Data Analyst
 
-I build practical, security-focused tools combining **OSINT**, **Cybersecurity**, **Data Analysis**, and **AI**.
+Focused on building real-world security automation tools, conducting Open Source Intelligence (OSINT) investigations, and leveraging AI/Data Analysis to detect and mitigate cyber threats.
 
-## Core Focus
-- **Cybersecurity & OSINT:** Threat detection, log analysis, metadata extraction, and digital footprinting.
-- **AI & Automation:** Integrating LLMs into security workflows for automated incident response.
-- **Secure Engineering:** Role-based access control, encryption (`AES`/`Fernet`), hashing (`SHA-256`), and clean architecture.
+---
 
-## Featured Projects
+### 🚀 Featured Portfolio Projects
 
-### 1. OSINT-Investigation-System
-A multi-role Python investigation tool (`M`, `A`, `B`) designed for structured OSINT workflows.
-- Hidden authentication (`getpass`) and `SHA-256` password hashing.
-- Image `EXIF` & `GPS` extraction with direct Google Maps links.
-- Encrypted reporting (`AES`/`Fernet`) with 12-hour timestamping.
+1. **[OSINT Investigation & Privacy Audit System](https://github.com/Mahmood-cyber/OSINT-Investigation-System)**
+   * Multi-user CLI tool (`Manager` & `Investigators`) with role-based access control.
+   * Implements **SHA-256** password hashing, **AES (Fernet)** encrypted reporting, EXIF metadata extraction, and automated **Google Maps** geolocation links.
 
-### 2. AI-Security-Log-Analyzer
-An automated server log analyzer built to detect Brute Force attacks.
-- Visual threat classification (`⛔` / `⚠️`) for rapid triage.
-- Integrated **Google Gemini API** to generate firewall blocking commands, defense plans, and automated reports.
+2. **[AI Security Log & Threat Analyzer](https://github.com/Mahmood-cyber/AI-Security-Log-Analyzer)**
+   * Combines statistical log parsing with **Google Gemini AI** to detect brute-force attacks and generate instant Linux firewall mitigation commands (`ufw`/`iptables`).
 
-## Continuous Practice
-- **TryHackMe Writeups:** Documenting practical labs and findings (`OhSINT`, `Source`, and more).
+3. **[AI Threat & Anomaly Triage Engine](https://github.com/Mahmood-cyber/ai-threat-triage)**
+   * Automated alert classification engine (`HIGH` / `MEDIUM` / `LOW`) backed by unit testing (`unittest`) to prioritize security incidents.
+
+---
+
+### 🎯 Hands-On Labs & Continuous Learning
+* **TryHackMe Write-ups:** Documented methodologies for OSINT investigations (`OhSINT`) and web vulnerability exploitation (`Source`).
+* **Core Stack:** Python • OSINT • Threat Intelligence • Data Analysis • Git/GitHub • Linux Security
