@@ -16,6 +16,10 @@ Focused on building real-world security automation tools, conducting Open Source
 3. **[AI Threat & Anomaly Triage Engine](https://github.com/Mahmood-cyber/ai-threat-triage)**
    * Automated alert classification engine (`HIGH` / `MEDIUM` / `LOW`) backed by unit testing (`unittest`) to prioritize security incidents.
 
+4. **[AI Cyber Threat Intel & Phishing Scanner](https://github.com/Mahmood-cyber/AI-Phishing-Threat-Scanner
+)**
+   * Smart URL forensics engine with input validation, **Google Gemini AI** safe-handling advisor, and a dark-mode Glassmorphism HTML report.
+   
 ---
 
 ### 🎯 Hands-On Labs & Continuous Learning
