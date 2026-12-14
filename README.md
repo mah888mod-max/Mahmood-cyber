@@ -19,6 +19,8 @@ Focused on building real-world security automation tools, conducting Open Source
 4. **[AI Cyber Threat Intel & Phishing Scanner](https://github.com/Mahmood-cyber/AI-Phishing-Threat-Scanner
 )**
    * Smart URL forensics engine with input validation, **Google Gemini AI** safe-handling advisor, and a dark-mode Glassmorphism HTML report.
+
+- 🎬 **[Cyber-Cinematic-UI-Kit](https://github.com/Mahmood-cyber/Cyber-Cinematic-UI-Kit)** — A 10-module interactive cybersecurity UI framework featuring Matrix Canvas portals, war-room HUDs, acoustic alerts, and terminal animations.
    
 ---
 
